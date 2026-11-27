@@ -1,0 +1,117 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R] /Count 6 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 645 >>
+stream
+BT /F1 18 Tf 0.22 0.78 0.84 rg 48 744 Td (GAUSSIAN ELIMINATION  |  STORYBOARD) Tj ET
+BT /F1 22 Tf 1 1 1 rg 48 680 Td (01  HOOK / INTRODUCTION  |  0:00-0:30) Tj ET
+0.06 0.12 0.20 rg 40 420 532 190 re f
+BT /F1 15 Tf 0.94 0.96 0.98 rg 60 570 Td (Dark navy title card. Three equations appear one by one; a) Tj 0 -25 Td (question frames the problem. They then transform into an) Tj 0 -25 Td (augmented matrix.) Tj 0 -25 Td ET
+BT /F1 13 Tf 1 0.82 0.40 rg 48 340 Td (x + y + z = 6   |   2x + y + 3z = 13   |   x + 2y + z = 8) Tj 0 -20 Td ET
+BT /F1 9 Tf 0.7 0.75 0.8 rg 48 36 Td (VISUAL PLAN  |  SILENT VIDEO; RECORDED NARRATION ADDED SEPARATELY) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 624 >>
+stream
+BT /F1 18 Tf 0.22 0.78 0.84 rg 48 744 Td (GAUSSIAN ELIMINATION  |  STORYBOARD) Tj ET
+BT /F1 22 Tf 1 1 1 rg 48 680 Td (02  CONCEPT INTRODUCTION  |  0:30-1:10) Tj ET
+0.06 0.12 0.20 rg 40 420 532 190 re f
+BT /F1 15 Tf 0.94 0.96 0.98 rg 60 570 Td (Equations map to a coefficient matrix and constants column.) Tj 0 -25 Td (Three operation cards show row swap, nonzero scaling, and row) Tj 0 -25 Td (replacement.) Tj 0 -25 Td ET
+BT /F1 13 Tf 1 0.82 0.40 rg 48 340 Td ([ coefficient matrix | constants ]) Tj 0 -20 Td ET
+BT /F1 9 Tf 0.7 0.75 0.8 rg 48 36 Td (VISUAL PLAN  |  SILENT VIDEO; RECORDED NARRATION ADDED SEPARATELY) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 643 >>
+stream
+BT /F1 18 Tf 0.22 0.78 0.84 rg 48 744 Td (GAUSSIAN ELIMINATION  |  STORYBOARD) Tj ET
+BT /F1 22 Tf 1 1 1 rg 48 680 Td (03  VISUAL INTUITION  |  1:10-2:00) Tj ET
+0.06 0.12 0.20 rg 40 420 532 190 re f
+BT /F1 15 Tf 0.94 0.96 0.98 rg 60 570 Td (Cyan rings mark pivots. Yellow operation labels accompany) Tj 0 -25 Td (entries changing to green zeros. The staircase matrix is) Tj 0 -25 Td (labeled row echelon form.) Tj 0 -25 Td ET
+BT /F1 13 Tf 1 0.82 0.40 rg 48 340 Td (R2 <- R2 - 2R1;  R3 <- R3 - R1;  then R3 <- R3 + R2) Tj 0 -20 Td ET
+BT /F1 9 Tf 0.7 0.75 0.8 rg 48 36 Td (VISUAL PLAN  |  SILENT VIDEO; RECORDED NARRATION ADDED SEPARATELY) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 607 >>
+stream
+BT /F1 18 Tf 0.22 0.78 0.84 rg 48 744 Td (GAUSSIAN ELIMINATION  |  STORYBOARD) Tj ET
+BT /F1 22 Tf 1 1 1 rg 48 680 Td (04  COMPLETE WORKED EXAMPLE  |  2:00-3:50) Tj ET
+0.06 0.12 0.20 rg 40 420 532 190 re f
+BT /F1 15 Tf 0.94 0.96 0.98 rg 60 570 Td (Show each row operation separately and component arithmetic) Tj 0 -25 Td (beside the affected row. The correct final row is [0 0 1 | 3].) Tj 0 -25 Td ET
+BT /F1 13 Tf 1 0.82 0.40 rg 48 340 Td ([1 1 1 | 6]   [0 -1 1 | 1]   [0 0 1 | 3]) Tj 0 -20 Td ET
+BT /F1 9 Tf 0.7 0.75 0.8 rg 48 36 Td (VISUAL PLAN  |  SILENT VIDEO; RECORDED NARRATION ADDED SEPARATELY) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 579 >>
+stream
+BT /F1 18 Tf 0.22 0.78 0.84 rg 48 744 Td (GAUSSIAN ELIMINATION  |  STORYBOARD) Tj ET
+BT /F1 22 Tf 1 1 1 rg 48 680 Td (05  BACK SUBSTITUTION  |  3:50-4:30) Tj ET
+0.06 0.12 0.20 rg 40 420 532 190 re f
+BT /F1 15 Tf 0.94 0.96 0.98 rg 60 570 Td (Read rows bottom-up to find z, then y, then x. Highlight the) Tj 0 -25 Td (solution and verify each original equation.) Tj 0 -25 Td ET
+BT /F1 13 Tf 1 0.82 0.40 rg 48 340 Td (z=3;  -y+3=1 => y=2;  x+2+3=6 => x=1) Tj 0 -20 Td ET
+BT /F1 9 Tf 0.7 0.75 0.8 rg 48 36 Td (VISUAL PLAN  |  SILENT VIDEO; RECORDED NARRATION ADDED SEPARATELY) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 631 >>
+stream
+BT /F1 18 Tf 0.22 0.78 0.84 rg 48 744 Td (GAUSSIAN ELIMINATION  |  STORYBOARD) Tj ET
+BT /F1 22 Tf 1 1 1 rg 48 680 Td (06  SUMMARY / CREDITS  |  4:30-5:00) Tj ET
+0.06 0.12 0.20 rg 40 420 532 190 re f
+BT /F1 15 Tf 0.94 0.96 0.98 rg 60 570 Td (Recap matrix, elimination, back substitution and verification.) Tj 0 -25 Td (Closing credits include name and ID placeholders, references,) Tj 0 -25 Td (and AI disclosure.) Tj 0 -25 Td ET
+BT /F1 13 Tf 1 0.82 0.40 rg 48 340 Td (Solution: \(x, y, z\) = \(1, 2, 3\)) Tj 0 -20 Td ET
+BT /F1 9 Tf 0.7 0.75 0.8 rg 48 36 Td (VISUAL PLAN  |  SILENT VIDEO; RECORDED NARRATION ADDED SEPARATELY) Tj ET
+endstream
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000148 00000 n 
+0000000218 00000 n 
+0000000344 00000 n 
+0000001039 00000 n 
+0000001165 00000 n 
+0000001839 00000 n 
+0000001965 00000 n 
+0000002658 00000 n 
+0000002786 00000 n 
+0000003444 00000 n 
+0000003572 00000 n 
+0000004202 00000 n 
+0000004330 00000 n 
+trailer
+<< /Size 16 /Root 1 0 R >>
+startxref
+5012
+%%EOF

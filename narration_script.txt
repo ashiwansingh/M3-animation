@@ -1,0 +1,47 @@
+NARRATION SCRIPT — Gaussian Elimination: Solve a 3 × 3 System Step by Step
+Target runtime: about 5 minutes. Record at a calm teaching pace. The on-screen holds are intentional; use the pauses to let each calculation settle.
+
+SCENE 1 — HOOK / INTRODUCTION (00:00–00:30)
+00:00–00:07  [Title hold; 2 s pause after title] Gaussian elimination is a systematic way to solve a system of linear equations. We will use it to solve three equations with three unknowns.
+00:07–00:14  [Question on screen; pause 2 s] How can we find the values of x, y, and z without guessing? We organize the equations so that each step makes the system simpler.
+00:14–00:24  [Equations appear one at a time; leave about 1 s after each] Here is our system: x plus y plus z equals six; two x plus y plus three z equals thirteen; and x plus two y plus z equals eight.
+00:24–00:30  [Matrix transformation; pause 2 s] Since the variables are in the same order in every equation, we can record their coefficients and constants in an augmented matrix.
+
+SCENE 2 — CONCEPT INTRODUCTION (00:30–01:10)
+00:30–00:42  [Equation-to-matrix layout; pause 2 s] A system of linear equations is a collection of equations that must all hold for the same values of the variables. The coefficient matrix contains the numbers multiplying x, y, and z. The augmented column contains the right-hand-side constants.
+00:42–00:50  [Augmented matrix hold; pause 2 s] The vertical divider separates those constants from the coefficients. Each row corresponds to one equation, so changing rows in a legal way keeps an equivalent system.
+00:50–01:06  [Three rules; pause briefly after each] There are three elementary row operations. We may swap two rows. We may multiply a row by any nonzero constant. Or we may add a multiple of one row to another row. These operations preserve the solution set.
+01:06–01:10  [Pause] We will use row replacement to create zeros.
+
+SCENE 3 — VISUAL INTUITION (01:10–02:00)
+01:10–01:20  [Pivot highlight; pause 2 s] The first pivot is the leading one in the first row. We use it to eliminate the entries directly below it.
+01:20–01:32  [Show R2 operation and arithmetic; pause 2 s] Subtract twice the first row from the second. Its first entry becomes two minus two, which is zero. We do the same kind of elimination on the third row by subtracting the first row.
+01:32–01:44  [Matrix updates; pause 2 s] After these operations, the first column has zeros below its pivot. The new second row begins with negative one, and the third row begins with one.
+01:44–01:54  [Second pivot / echelon form; pause 2 s] Now add the second row to the third. This makes the entry below the second pivot zero and reveals a final pivot in the third column.
+01:54–02:00  [Hold] This staircase pattern is row echelon form. Each pivot steps to the right, with zeros beneath it.
+
+SCENE 4 — COMPLETE WORKED EXAMPLE (02:00–03:50)
+02:00–02:10  [Starting matrix; pause 2 s] We begin with the augmented matrix. The first pivot is one, at the top left.
+02:10–02:28  [R2 → R2 − 2R1; show component calculation and resulting row; pause 3 s] Replace row two with row two minus twice row one. Entry by entry, thirteen minus twice six is one; three minus twice one is one; one minus twice one is negative one; and the first entry becomes zero. The new second row is zero, negative one, one, augmented by one.
+02:28–02:45  [R3 → R3 − R1; show component calculation and result; pause 3 s] Next, replace row three with row three minus row one. The constants give eight minus six, or two. The coefficients become zero, one, and zero. So the third row is zero, one, zero, augmented by two.
+02:45–02:55  [Hold on intermediate matrix; pause 3 s] At this point both entries below the first pivot are zero. We can move to the second column.
+02:55–03:20  [R3 → R3 + R2; show component calculation and result; pause 4 s] Add row two to row three. Zero plus zero is zero; one plus negative one is zero; zero plus one is one; and two plus one is three. The third row becomes zero, zero, one, augmented by three.
+03:20–03:35  [Final echelon matrix; pause 3 s] We have reached echelon form. Notice that the third row says z equals three. There is no need to negate that row. Negating it would change it to zero, zero, negative one, augmented by negative three, which represents the same equation but is unnecessary.
+03:35–03:50  [Hold before next scene] We can now read the unknowns from the bottom row upward.
+
+SCENE 5 — BACK SUBSTITUTION AND VERIFICATION (03:50–04:30)
+03:50–03:58  [z calculation; pause 2 s] The last row gives z equals three.
+03:58–04:10  [y calculation; pause 2 s] The second row says negative y plus z equals one. Substituting z equals three gives negative y plus three equals one, so y equals two.
+04:10–04:20  [x calculation; pause 2 s] The first row says x plus y plus z equals six. Substitute two and three to get x plus five equals six, so x equals one.
+04:20–04:30  [Verification; allow each check to remain readable] The solution is one, two, three. Substitution gives six in the first equation, thirteen in the second, and eight in the third. All three equations check.
+
+SCENE 6 — SUMMARY AND CREDITS (04:30–05:00)
+04:30–04:38  [Summary step one; pause 1 s] First, write the system as an augmented matrix.
+04:38–04:46  [Step two; pause 1 s] Second, use elementary row operations to create echelon form.
+04:46–04:53  [Step three; pause 1 s] Third, use back substitution and verify the answer in the original equations.
+04:53–05:00  [Credits screen; leave a 3 s silent hold at the end] Our solution is x equals one, y equals two, z equals three. Thank you.
+
+RECORDING NOTES
+- No narration, music, or sound effects are embedded in the project.
+- Keep the pace measured; the matrix arithmetic needs room to be read. If a line takes longer, use the on-screen holds rather than speaking faster.
+- Replace [ADD NAME] and [ADD ID] on the closing screen before submission.

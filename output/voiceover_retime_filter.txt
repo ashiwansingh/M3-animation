@@ -1,0 +1,7 @@
+[0:v]trim=start=0.000000:end=30.000000,setpts=(PTS-STARTPTS)*1.6666666667,fps=30,setsar=1[v0];
+[0:v]trim=start=30.000000:end=70.000000,setpts=(PTS-STARTPTS)*1.3250000000,fps=30,setsar=1[v1];
+[0:v]trim=start=70.000000:end=120.000000,setpts=(PTS-STARTPTS)*1.1200000000,fps=30,setsar=1[v2];
+[0:v]trim=start=120.000000:end=230.000000,setpts=(PTS-STARTPTS)*0.8909090909,fps=30,setsar=1[v3];
+[0:v]trim=start=230.000000:end=270.000000,setpts=(PTS-STARTPTS)*1.1000000000,fps=30,setsar=1[v4];
+[0:v]trim=start=270.000000:end=300.000000,setpts=(PTS-STARTPTS)*0.7840889000,fps=30,setsar=1[v5];
+[v0][v1][v2][v3][v4][v5]concat=n=6:v=1:a=0[vout]

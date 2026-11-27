@@ -1,0 +1,51 @@
+VOICE RECORDING TRANSCRIPT — Maths.m4a
+Duration: 05:24.5 | Language: English
+This transcript was generated with local speech recognition and lightly corrected for obvious mathematical terms using the supplied narration script.
+
+SCENE 1 — HOOK / INTRODUCTION (00:00–00:47)
+Gaussian elimination is a systematic way to solve a system of linear equations. Let’s use it to solve three equations with three unknowns.
+
+How can we find the values of x, y, and z without guessing? We will organize the equations so each step makes the system simpler.
+
+Here is our system: x plus y plus z equals six; two x plus y plus three z equals thirteen; and x plus two y plus z equals eight. Because the variables appear in the same order in every equation, we can record their coefficients and constants in an augmented matrix.
+
+SCENE 2 — CONCEPT INTRODUCTION (00:50–01:41)
+A system of linear equations is a group of equations that must all hold for the same values of the variables. The coefficient matrix contains the numbers multiplying x, y, and z. The augmented column contains the constants on the right-hand side.
+
+The divider separates the constants from the coefficients. Each row represents one equation. We can change rows using certain legal operations and keep an equivalent system.
+
+There are three elementary row operations. We can swap two rows. We can multiply a row by any nonzero constant. Or we can add a multiple of one row to another row. These operations preserve the solution set. We will use row replacement to create zeros.
+
+SCENE 3 — VISUAL INTUITION (01:43–02:37)
+The first pivot is the leading one in the first row. We use it to eliminate the entries below it.
+
+Subtract twice the first row from the second. The first entry becomes two minus two, which is zero. Then subtract the first row from the third row to make its first entry zero too. Now there are zeros below the first pivot. The second row begins with negative one, and the third row begins with one.
+
+Add the second row to the third row. This makes the entry below the second pivot zero and leaves a final pivot in the third column. This staircase pattern is called row echelon form. Each pivot steps to the right, with zeros below it.
+
+SCENE 4 — COMPLETE WORKED EXAMPLE (02:39–04:15)
+We begin with the augmented matrix. The first pivot is one, at the top left.
+
+Replace row two with row two minus twice row one. The first entry becomes zero. The second becomes one minus two, or negative one. The third becomes three minus two, or one. And the constant becomes thirteen minus twelve, or one. So the new second row is zero, negative one, one, augmented by one.
+
+Next, replace row three with row three minus row one. The entries become zero, one, and zero. The constant becomes eight minus six, or two. So the new third row is zero, one, zero, augmented by two.
+
+Both entries below the first pivot are now zero. We can move to the second column.
+
+Add row two to row three. Zero plus zero is zero. One plus negative one is zero. Zero plus one is one. And two plus one is three. The third row becomes zero, zero, one, augmented by three.
+
+We have reached echelon form. The last row tells us that z equals three. There is no need to negate this row. If we did, it would become zero, zero, negative one, augmented by negative three—not zero, zero, one, augmented by negative three.
+
+Now we can read the unknowns from the bottom row upward.
+
+SCENE 5 — BACK SUBSTITUTION AND VERIFICATION (04:17–04:59)
+The last row gives z equals three. The second row says negative y plus z equals one. Substitute z equals three: negative y plus three equals one, so y equals two.
+
+The first row says x plus y plus z equals six. Substitute two and three: x plus two plus three equals six, so x equals one.
+
+Our solution is x equals one, y equals two, and z equals three. Substitution gives six in the first equation, thirteen in the second, and eight in the third. All three equations check.
+
+SCENE 6 — SUMMARY AND CREDITS (05:01–05:22)
+First, write the system as an augmented matrix. Second, use elementary row operations to reach echelon form. Third, use back substitution and check the answer in the original equations.
+
+The solution is x equals one, y equals two, and z equals three. Thank you.
